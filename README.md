@@ -2,11 +2,9 @@
 
 > **Smart Missing Persons Platform — منصة ذكية للإبلاغ عن المفقودين والعثور عليهم**
 
-[![Status](https://img.shields.io/badge/Status-Live%20Demo-brightgreen)](https://mad-prime-genre--semi22gmil.replit.app)
+[![Repository](https://img.shields.io/badge/Repository-GitHub-blue)](https://github.com/mahamasr059-dev/Athar)
 [![Docs](https://img.shields.io/badge/docs-Arabic%20RTL-green)](docs/)
 [![License](https://img.shields.io/badge/Academic-Project-lightgrey)](#)
-
-**رابط التجربة الحية:** https://mad-prime-genre--semi22gmil.replit.app
 
 ---
 
@@ -66,12 +64,26 @@
 
 ## 6) أعضاء الفريق (Team Members)
 
-| الدور | الاسم | GitHub |
-|---|---|---|
-| المشرفة | د. منة الله | — |
-| تنفيذ المشروع | سامي | `semi22gmil-maker` |
+| الدور | الاسم |
+|---|---|
+| قائدة الفريق | مها معصار |
+| عضوة فريق | وجدان دبوان |
+| عضوة فريق | كناري حسين |
+| عضوة فريق | رغد منير |
+| المشرفة | د. منة الله |
 
-التنفيذ الحالي للمشروع فردي.
+### تقسيم الموديولات على أعضاء الفريق
+
+وُزّعت موديولات المنصة على العضوات الأربع بحيث تغطي كل عضوة موديولاً محدداً في الخلفية والواجهة، وتشرحه بنفسها في العرض والمناقشة:
+
+| العضوة | الموديول | أين يوجد في الكود | فرع GitHub المقترح |
+|---|---|---|---|
+| مها معصار — قائدة الفريق | قيادة المشروع + المصادقة والأدوار والصلاحيات | `backend/src/auth/` و`backend/src/common/` | `feature/auth-roles` |
+| وجدان دبوان | البلاغات والتواصل حولها | `backend/src/reports/` و`backend/src/storage/` و`backend/src/notifications/` | `feature/reports` |
+| كناري حسين | الجهة المختصة والإدارة والمطابقة الذكية | `backend/src/matches/` و`backend/src/dashboard/` و`backend/src/users/` | `feature/authority-matches-admin` |
+| رغد منير | قاعدة البيانات والتوثيق والاختبار والنشر | `backend/prisma/` و`docs/` و`.github/workflows/ci.yml` | `feature/database-docs-ci` |
+
+التفاصيل الكاملة لكل موديول — ما يشمله، وأين يوجد في الكود، ومتطلبات الدكتور التي يغطيها، وما تشرحه كل عضوة في المناقشة، ومسؤوليات GitHub المطلوبة منها — في [`docs/08-team-modules.md`](docs/08-team-modules.md).
 
 ## 7) معمارية المشروع (Architecture)
 
@@ -98,7 +110,7 @@ flowchart TB
 **المتطلبات المسبقة:** Node.js 24، وpnpm 10، وقاعدة PostgreSQL.
 
 ```bash
-git clone https://github.com/semi22gmil-maker/Athar.git
+git clone https://github.com/mahamasr059-dev/Athar.git
 cd Athar
 pnpm install
 ```
@@ -196,9 +208,7 @@ pnpm --filter @workspace/athar-backend run build
 
 | البند | الرابط/الحالة |
 |---|---|
-| التطبيق المنشور | https://mad-prime-genre--semi22gmil.replit.app |
-| مستودع GitHub | https://github.com/semi22gmil-maker/Athar |
-| فحص السلامة | https://mad-prime-genre--semi22gmil.replit.app/api/healthz |
+| مستودع GitHub | https://github.com/mahamasr059-dev/Athar |
 
 ---
 
@@ -225,6 +235,7 @@ Athar/
 - [`docs/05-architecture-diagram.md`](docs/05-architecture-diagram.md) — مخطط المعمارية
 - [`docs/06-activity-diagrams.md`](docs/06-activity-diagrams.md) — مخططات النشاط
 - [`docs/07-sequence-diagrams.md`](docs/07-sequence-diagrams.md) — مخططات التسلسل
+- [`docs/08-team-modules.md`](docs/08-team-modules.md) — تقسيم موديولات المنصة على أعضاء الفريق
 - [`docs/architecture.md`](docs/architecture.md) و[`docs/erd.md`](docs/erd.md) — وصف معمارية وكيانات التنفيذ الحالي
 
 ## حماية البيانات
